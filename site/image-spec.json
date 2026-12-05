@@ -1,0 +1,152 @@
+[
+  {
+    "name": "home-hero",
+    "aspect_ratio": "3:4",
+    "prompt": "Photorealistic candid photo of a couple in their early 30s on a second date at a small outdoor wine bar on a cobbled side street at golden hour. She has short curly black hair and deep brown skin, wearing a mustard linen shirt; he has a trimmed beard, light brown skin, wearing a navy overshirt. She is mid-laugh, head tilted back, he is grinning at her. Two glasses of wine on a small round zinc table. Vertical framing, both faces in the upper half, warm low sun flaring softly from the side. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "home-hero-wide",
+    "aspect_ratio": "16:9",
+    "prompt": "Photorealistic candid wide photo of a couple in their early 30s laughing together on a park bench by a city river at golden hour, she has short curly black hair and deep brown skin in an oatmeal knit sweater, he has a trimmed beard and light brown skin in a charcoal overshirt, both turned toward each other mid-laugh, sitting on the right half of the frame. The left half is soft out-of-focus river, trees and warm evening sky, calm and uncluttered. Cinematic wide composition. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "mission-portrait",
+    "aspect_ratio": "3:4",
+    "prompt": "Photorealistic candid photo of a man and a woman in their late 20s walking arm in arm down a quiet tree-lined residential street in soft overcast morning light, seen from slightly behind and to the side, she is laughing and leaning into him, he carries two paper cups of coffee, muted natural tones, she has long dark hair and a camel coat, he has short sandy hair and a navy jacket. Vertical framing. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "home-hero-inset",
+    "aspect_ratio": "1:1",
+    "prompt": "Photorealistic close-up of two hands nearly touching across a small marble cafe table, two ceramic cups of coffee with latte art, a folded paper napkin, morning window light, warm wood chairs blurred behind. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "home-band",
+    "aspect_ratio": "16:9",
+    "prompt": "Photorealistic wide candid photo of a lively summer evening in a city park, groups of friends in their late 20s and 30s sitting on picnic blankets on a grassy slope, string lights in the trees, warm golden dusk light, a couple in the foreground sharing a laugh while sitting on the grass. Cinematic wide composition with open sky in the upper third. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "step-profile",
+    "aspect_ratio": "3:4",
+    "prompt": "Photorealistic candid photo of a man in his late 20s with a shaved head and dark brown skin, wearing a faded olive t-shirt, sitting cross-legged on a sunlit wooden floor of his apartment, writing in a small paper notebook with a pencil and smiling to himself, a houseplant and a stack of records behind him. Vertical framing. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "step-like",
+    "aspect_ratio": "3:4",
+    "prompt": "Photorealistic candid photo of a woman in her early 30s with a long auburn braid and freckles, wearing a striped cotton shirt, sitting on a deep green velvet armchair by a big window, laughing out loud with her hand over her mouth as if she just read something funny in the plain cream paperback book open on her knee. Vertical framing. No film borders, no black edges, the photo runs edge to edge. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "step-date",
+    "aspect_ratio": "3:4",
+    "prompt": "Photorealistic candid photo of a man and a woman in their late 20s meeting for the first time outside a small corner bookstore with books displayed in the window, he is holding the door open, both smiling a little shyly, early evening light, she has a sleek black bob and East Asian features and a camel coat, he has wavy brown hair and a grey knit sweater. Vertical framing. Book spines and shop window have no readable text. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "story-june-ollie",
+    "aspect_ratio": "3:4",
+    "prompt": "Photorealistic candid photo of a couple in their early 30s on a city rooftop at blue hour, string lights, she leans her head on his shoulder, she has long straight black hair and South Asian features wearing a rust sweater, he has red hair and a beard wearing a denim jacket, both smiling softly, city lights blurred behind. Vertical framing. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "story-ana-kofi",
+    "aspect_ratio": "4:3",
+    "prompt": "Photorealistic candid photo of a couple in their mid 30s cooking together in a small warm home kitchen, he has dark brown skin and short locs, wearing an apron over a white tee, tasting sauce from a wooden spoon she holds out to him, she has wavy chestnut hair and light olive skin, laughing, pans and fresh herbs on the counter, afternoon window light. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "story-rae-sam",
+    "aspect_ratio": "3:4",
+    "prompt": "Photorealistic candid photo of two women in their late 20s, a couple, standing at the railing of a ferry deck on a breezy sunny day, wind in their hair, one with a blonde pixie cut and a yellow raincoat, the other with long dark curly hair and brown skin in a navy sweater, sharing a laugh, water and a hazy harbor behind them. Vertical framing. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "story-luis-maya",
+    "aspect_ratio": "4:3",
+    "prompt": "Photorealistic candid photo of a couple in their early 30s resting on a grassy mountain ridge on a hike, both in casual hiking clothes, he has light brown skin and a short black beard, she has long dark hair in a ponytail and tan skin, sharing an orange, wide valley view with soft haze behind them, late morning sun. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "story-hana-ben",
+    "aspect_ratio": "3:4",
+    "prompt": "Photorealistic candid photo of a couple in their late 20s flipping through vinyl records in a cozy record shop, she has a black bob with bangs and East Asian features wearing an oversized cream cardigan, he has curly blond hair and a corduroy jacket, she is showing him a record and he is laughing, warm tungsten light. Record sleeves are plain colored with no artwork text. Vertical framing. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "story-jo-aaron",
+    "aspect_ratio": "4:3",
+    "prompt": "Photorealistic candid photo of two men in their early 30s, a couple, lying on a picnic blanket in a sunny park, one with dark brown skin and a short fade in a white linen shirt, the other with light skin, dark hair and glasses in a sage green tee, propped on elbows and laughing together, a paper bag of fruit and a bottle of lemonade beside them, dappled light through trees. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "story-wedding",
+    "aspect_ratio": "16:9",
+    "prompt": "Photorealistic candid wide photo of a small joyful backyard wedding celebration at golden hour, a couple in their early 30s in the center, she in a simple ivory slip dress, he in a light grey suit with no tie, friends around a long wooden table with candles and wildflowers throwing paper petals, everyone laughing. Cinematic wide composition. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "safety-hero",
+    "aspect_ratio": "16:9",
+    "prompt": "Photorealistic wide candid photo of a bright, busy daytime cafe with big windows, a woman in her late 20s with braided hair and dark skin wearing a cream blazer sitting at a window table, relaxed and smiling at someone just out of frame, other patrons softly blurred, plants and warm wood interior. Cinematic wide composition with the woman on the right third. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "safety-verify",
+    "aspect_ratio": "3:4",
+    "prompt": "Photorealistic natural portrait of a man in his early 30s with light brown skin, a short black beard and kind eyes, wearing a simple charcoal crewneck, looking directly into the camera with a relaxed half smile, plain warm beige wall behind him, even soft daylight, like a clean verification portrait but still editorial. Vertical framing, face centered in the upper half. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "safety-public",
+    "aspect_ratio": "4:3",
+    "prompt": "Photorealistic candid photo of a sunny outdoor cafe terrace on a busy pedestrian street at midday, a man and a woman in their early 30s on a first date at a small table, plenty of people walking by, potted olive trees, striped awning out of focus, relaxed and safe-feeling atmosphere. Any awning or signs are blank. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "safety-friend",
+    "aspect_ratio": "4:3",
+    "prompt": "Photorealistic candid photo of two female friends in their late 20s on a sofa at home in the evening, one with a dark brown afro and a green sweater, the other with straight light brown hair and a white tee, sitting close and chatting with mugs of tea, one gesturing as she talks, warm lamp light, books and plants in the background. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "premium-hero",
+    "aspect_ratio": "3:4",
+    "prompt": "Photorealistic candid photo of a woman in her early 30s with a sleek dark ponytail and Middle Eastern features wearing a honey-yellow knit top, leaning against a sunny white wall on a city street, eyes closed and smiling into the sun, holding a takeaway coffee in a plain paper cup. Vertical framing, strong warm afternoon light and crisp shadows. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "premium-band",
+    "aspect_ratio": "16:9",
+    "prompt": "Photorealistic candid wide photo of a couple in their early 30s slow dancing barefoot in a warm, softly lit living room in the evening, she has short platinum hair and wears a black sweater, he has dark brown skin and wears a rust shirt, both laughing, a record player and lamp in the background. Cinematic wide composition. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "press-team",
+    "aspect_ratio": "16:9",
+    "prompt": "Photorealistic candid wide photo of a small creative team of five adults in their late 20s to 40s gathered around a big wooden table in a bright plant-filled studio office, sticky notes and paper sketches on the table and the wall, mid-conversation and laughing, diverse group in casual clothes, large industrial windows. The sticky notes and sketches have no readable text. Cinematic wide composition. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "press-portrait",
+    "aspect_ratio": "3:4",
+    "prompt": "Photorealistic editorial portrait of a woman in her early 40s with grey-streaked dark curly hair and brown skin, wearing a black turtleneck and a simple gold chain, sitting on a wooden stool in a bright studio, confident warm smile, plain warm grey backdrop. Vertical framing. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "help-hero",
+    "aspect_ratio": "16:9",
+    "prompt": "Photorealistic candid wide photo of a calm Sunday morning at home, a man in his early 30s with tousled dark hair in a soft grey hoodie sitting on a sunlit sofa with a mug of tea and a paperback book on his lap, smiling to himself, linen curtains and plants, very warm and calm. Cinematic wide composition with the man on the left third. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "auth-login",
+    "aspect_ratio": "3:4",
+    "prompt": "Photorealistic candid photo of a couple in their late 20s walking through a night food market under warm string lights, she has a dark brown bob and East Asian features in a black leather jacket, he has light brown skin and curly hair in a cream overshirt, sharing a paper tray of dumplings and laughing. Stalls are simple wooden counters with steam and lanterns, no banners, no flags, no signs, no printed text anywhere. Vertical framing. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "auth-signup",
+    "aspect_ratio": "3:4",
+    "prompt": "Photorealistic candid photo of a woman in her late 20s with a curly red-brown afro and deep brown skin, wearing a cobalt blue jacket, riding a vintage bicycle down a tree-lined city street in golden morning light, big open smile. Vertical framing, motion feels relaxed. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "hiw-hero",
+    "aspect_ratio": "16:9",
+    "prompt": "Photorealistic candid wide photo of a couple in their early 30s strolling through a sunny outdoor farmers market, he carries a paper bag of bread and flowers, she points at a stall of peaches and laughs, she has wavy black hair and a white sundress, he has a buzz cut and a sage overshirt. Stall signs blank. Cinematic wide composition. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "hiw-chat",
+    "aspect_ratio": "4:3",
+    "prompt": "Photorealistic candid photo of a man and a woman in their late 20s at a cozy bar counter on a first date, leaning toward each other in conversation, warm tungsten light, two cocktails, she has a long dark braid and a green slip top, he has short blond hair and a black tee, genuine smiles. Bottles behind the bar have no labels. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "notfound",
+    "aspect_ratio": "4:3",
+    "prompt": "Photorealistic photo of an empty small round cafe table for two on a sunlit sidewalk, two chairs, two untouched cups of coffee, one chair turned slightly away as if someone just left, warm late afternoon light and long shadows, quiet street behind. No people. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  },
+  {
+    "name": "app-hands",
+    "aspect_ratio": "4:3",
+    "prompt": "Photorealistic candid photo of a woman in her late 20s with black hair in a high bun and light brown skin, wearing a cream knit, sitting on a sunny park bench, laughing as she looks off to the side, a takeaway coffee in a plain cup beside her, soft green park background. No phones, laptops or screens visible. Shot on a 50mm lens at f/2, soft natural light, shallow depth of field, warm true-to-life color, subtle film grain, premium editorial lifestyle photography. Full-bleed, the backdrop fills the entire frame. Fictional adults, not real or famous people. Fully clothed, tasteful. No text, no logos, no brand names, no watermarks."
+  }
+]

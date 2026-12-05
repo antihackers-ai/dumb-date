@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join DumbDate</title>
+<meta name="description" content="Make a DumbDate account.">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:title" content="Join DumbDate">
+<meta property="og:description" content="Make a DumbDate account.">
+<meta property="og:image" content="/images/home-hero-wide.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Inter+Tight:wght@600;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="sample-banner" role="note"><strong>SAMPLE</strong> DumbDate isn't a real dating app. It's an Antihackers demo with security mistakes left in on purpose. Every person here is made up. Don't enter real details.</div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="/" aria-label="DumbDate home"><svg viewBox="0 0 34 26" aria-hidden="true"><circle cx="11.5" cy="10.5" r="9.5" fill="#5B2E91"/><circle class="mark-ink" cx="22.5" cy="15.5" r="9.5"/></svg><span>dumbdate</span></a>
+    <nav class="main-nav" aria-label="Main"><a href="/how-it-works">How it works</a><a href="/stories">Stories</a><a href="/safety">Safety</a><a href="/premium">Premium</a><a href="/help">Help</a></nav>
+    <div class="header-actions">
+      <a class="login-link" href="/login">Log in</a>
+      <a class="button button-ink button-small" href="/signup">Join DumbDate</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <nav aria-label="Mobile"><a href="/how-it-works">How it works</a><a href="/stories">Stories</a><a href="/safety">Safety</a><a href="/premium">Premium</a><a href="/help">Help</a><a href="/login">Log in</a></nav>
+  <div class="button-row"><a class="button button-ink" href="/signup">Join DumbDate</a><a class="button button-outline" href="/app/">Open the app</a></div>
+  <div class="store-badges">
+  <a class="store-badge" href="/app/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M10.5 18.5h3" stroke-linecap="round"/></svg><span><small>Download on</small><strong>iOS</strong></span></a>
+  <a class="store-badge" href="/app/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4.5 20.5h15"/></svg><span><small>Get it on</small><strong>Android</strong></span></a>
+</div>
+</div>
+<main>
+
+<section class="auth">
+  <div class="auth-visual">
+    <div class="photo "><img src="/images/auth-signup.jpg" alt="A woman smiling as she rides a bike down a leafy street" loading="eager"></div>
+    <div class="auth-quote"><p>Fewer swipes. Better Saturdays.</p><span>Join free. Upgrade only if you want to.</span></div>
+  </div>
+  <div class="auth-panel"><div class="auth-box">
+<h1>Let's get you a date.</h1>
+<p class="lede">Make your account in a minute. You'll add photos and prompts in the app.</p>
+<form class="form" id="signup-form" novalidate>
+  <p class="form-error" role="alert"></p>
+  <div class="field"><label for="signup-first-name">First name</label><input id="signup-first-name" name="firstName" autocomplete="given-name" placeholder="What people will call you" required></div>
+  <div class="field"><label for="signup-email">Email</label><input id="signup-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+  <div class="field"><label for="signup-password">Password</label><input id="signup-password" name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" minlength="8" required></div>
+  <div class="field"><label for="signup-birth-date">Birth date</label><input id="signup-birth-date" name="birthDate" type="date" max="2008-12-04" required><span class="hint">You must be 18 or older. Your age is shown, never your birthday.</span></div>
+  <fieldset class="field">
+    <legend>I am a</legend>
+    <div class="segmented">
+      <label><input type="radio" name="gender" value="woman" required><span>Woman</span></label>
+      <label><input type="radio" name="gender" value="man"><span>Man</span></label>
+      <label><input type="radio" name="gender" value="nonbinary"><span>Nonbinary</span></label>
+    </div>
+  </fieldset>
+  <button class="button button-ink button-block" type="submit">Join DumbDate</button>
+  <p class="tiny muted">By joining you agree to our <a href="/help#legal">terms</a> and <a href="/safety#rules">community rules</a>. This is a sample app: don't use a real email or password.</p>
+</form>
+<p class="auth-switch">Already have an account? <a class="text-link" href="/login">Log in</a></p>
+</div></div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="wordmark" href="/" aria-label="DumbDate home"><svg viewBox="0 0 34 26" aria-hidden="true"><circle cx="11.5" cy="10.5" r="9.5" fill="#5B2E91"/><circle class="mark-ink" cx="22.5" cy="15.5" r="9.5"/></svg><span>dumbdate</span></a>
+        <p>Swipe less, match more. A dating app for people who would rather be on a date than on their phone.</p>
+        <div class="store-badges">
+  <a class="store-badge" href="/app/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M10.5 18.5h3" stroke-linecap="round"/></svg><span><small>Download on</small><strong>iOS</strong></span></a>
+  <a class="store-badge" href="/app/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4.5 20.5h15"/></svg><span><small>Get it on</small><strong>Android</strong></span></a>
+</div>
+        <form class="newsletter" aria-label="Newsletter">
+          <label class="visually-hidden" for="newsletter-email">Email</label>
+          <input id="newsletter-email" type="email" placeholder="Monthly date ideas" required>
+          <button class="button button-light button-small" type="submit">Sign up</button>
+        </form>
+        <p class="newsletter-note" aria-live="polite"></p>
+      </div>
+      <div class="footer-col"><h2>Company</h2><ul><li><a href="/press">Press</a></li><li><a href="/press#leadership">Leadership</a></li><li><a href="/press#news">Announcements</a></li><li><a href="/press#kit">Brand assets</a></li><li><a href="/press#contact">Contact press</a></li></ul></div>
+      <div class="footer-col"><h2>Community</h2><ul><li><a href="/stories">Success stories</a></li><li><a href="/stories#share">Share your story</a></li><li><a href="/how-it-works">How it works</a></li><li><a href="/premium">Plus and Premium</a></li><li><a href="/app/">Open the web app</a></li></ul></div>
+      <div class="footer-col"><h2>Safety</h2><ul><li><a href="/safety">Safety center</a></li><li><a href="/safety#verification">Photo verification</a></li><li><a href="/safety#block-and-report">Block and report</a></li><li><a href="/safety#tips">Date safety tips</a></li><li><a href="/safety#rules">Community rules</a></li></ul></div>
+      <div class="footer-col"><h2>Help</h2><ul><li><a href="/help">Help center</a></li><li><a href="/help#account">Account and login</a></li><li><a href="/help#billing">Billing</a></li><li><a href="/help#matching">Matching</a></li><li><a href="/help#contact">Contact us</a></li></ul></div>
+      <div class="footer-col"><h2>Legal</h2><ul><li><a href="/help#legal">Terms of use</a></li><li><a href="/help#legal">Privacy</a></li><li><a href="/help#legal">Cookies</a></li><li><a href="/safety#rules">Community rules</a></li><li><a href="/help#legal">Accessibility</a></li></ul></div>
+    </div>
+    <div class="footer-mid">
+      <nav class="footer-social" aria-label="Social"><a href="https://example.com/dumbdate/instagram">Instagram</a><a href="https://example.com/dumbdate/tiktok">TikTok</a><a href="https://example.com/dumbdate/youtube">YouTube</a><a href="https://example.com/dumbdate/linkedin">LinkedIn</a></nav>
+      <p class="footer-locale">English (US)</p>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 DumbDate. A sample dating app by Antihackers. Every person, story and quote here is made up.</p>
+      <nav aria-label="Legal"><a href="/help#legal">Terms</a><a href="/help#legal">Privacy</a><a href="/help#legal">Cookies</a><a href="/safety#rules">Community rules</a></nav>
+    </div>
+  </div>
+</footer>
+<script src="/main.js"></script>
+</body>
+</html>
