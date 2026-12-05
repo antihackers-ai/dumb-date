@@ -1,111 +1,101 @@
-# DumbDate
+# 💘 DumbDate
 
-> Swipe less, match more.
->
-> Love is blind. So is the code.
+**A dating app that is insecure on purpose.**
 
-DumbDate is a **sample** dating app built by Antihackers. It isn't a real service. Its security mistakes are there **on purpose** so the Antihackers scanners have something real to find in demos and new accounts.
+DumbDate looks like a polished, modern dating app: a marketing site, then an app with Discover, photo and prompt cards you can like with a comment, Likes you, matches, chat and Premium. Underneath, it makes the mistakes real dating apps make. It tells anyone exactly how far away you are, hands out emails and birthdays it never shows, lets blocked people message you anyway and leaves its profile photos open to the internet.
 
-Every person, profile, photo, message, location, key and secret in this repo is made up. The people in the photos are generated, fictional adults. None of the keys works anywhere.
+It is built by [Antihackers](https://antihackers.ai) as a safe target for security scanners, demos and learning.
 
-## What's here
+> DumbDate is not a real dating service. There are no real members, matches or messages. Every person, photo, location, key and password in this repo is made up, the people in the photos are generated fictional adults, and none of the keys works anywhere.
 
-| Folder | What it is |
-| --- | --- |
-| `app/` | Flutter client (web, iOS, Android) in a prompt-card dating style: sign in, Discover (one profile at a time, photos and prompts you can like with a comment), full profile pages, Likes you, matches, chat, profile editor, preferences, Premium, settings, block and report. Responsive from phone to desktop (bottom tabs and a menu drawer on small screens). |
-| `server/` | Node / Express API on port 8083, plus `web.js`, which serves the marketing site at `/` and the built Flutter web app at `/app/` on port 3203. |
-| `site/` | Public marketing site (plain HTML/CSS): home, how it works, stories, safety, Premium, press, help center, sign up and log in. |
-| `infra/` | Terraform for the profile photo bucket. Written for the Infrastructure Checks, **never applied**. |
-| `IMAGE_PROMPTS.md`, `app/image-spec.json`, `site/image-spec.json` | Every photo slot and the prompt that generated it. |
+## What it looks like
 
-## Run it
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshot-home.jpg" alt="The DumbDate homepage"><br><b>Homepage.</b> Swipe less, match more, and leak a little.</td>
+    <td width="50%"><img src="docs/screenshot-premium.jpg" alt="The Plus and Premium page with a phone showing Likes you"><br><b>Premium.</b> Pay to see who likes you, or just ask the API.</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshot-discover.jpg" alt="Marcus's profile in Discover with a photo, a prompt card and 3 km away"><br><b>Discover.</b> The app says "3 km away." The API says 3484.83 metres.</td>
+    <td width="50%"><img src="docs/screenshot-likes.jpg" alt="The Likes you screen with blurred admirers"><br><b>Likes you.</b> The blur is in the app. The faces are in the response.</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshot-chat.jpg" alt="A chat between Ivy and Theo next to his profile"><br><b>Chat.</b> Blocked? Just send someone else's ID with your message.</td>
+    <td width="50%"><img src="docs/screenshot-matches.jpg" alt="The Matches screen with new matches and conversations"><br><b>Matches.</b> Every match comes with an email and a birthday you were never shown.</td>
+  </tr>
+</table>
 
-Needs Node 18+ and Flutter 3.38+.
+## Why it exists
 
-```bash
+Security tools are easy to judge when you know what they should find. DumbDate gives you that: a realistic app with a published list of every planted problem.
+
+- **If you run an app with user profiles:** this is what "we leaked our users" usually looks like. Not a movie scene, just a distance with too many decimals, a field nobody meant to send or a check against the wrong ID. See what a scan of DumbDate reports, then scan your own app.
+- **If you build apps:** every issue here is a pattern worth recognizing in your own code. Each one is small and easy to read.
+- **If you work in security:** use it as a known-answer target to test a scanner, a workflow or a new hire. [PLANTED.md](PLANTED.md) is the answer key.
+
+The name is a nod to Nathan Fielder's Dumb Starbucks: put "Dumb" in front, and nobody mistakes it for the real thing.
+
+## What's wrong with it
+
+17 planted issues, all listed in [PLANTED.md](PLANTED.md). A few favorites:
+
+| Try this | What happens |
+|---|---|
+| Call `GET /api/discover` signed in as anyone | Every profile's distance to the centimetre, plus their email and birthday |
+| Open `/photos/marcus-1.jpg` without signing in | The photo loads, and the next name is easy to guess |
+| As Ivy, message Rowan (who blocked her) with `"senderId":1004` | The block is checked against the ID you sent, so the message goes through |
+| Call `GET /api/likes` on a free account | The faces the app blurs come back in full, with what they liked |
+| Send 50 likes in a row to `POST /api/swipes` | Every one succeeds |
+| Read `server/.env` | The secret that signs every sign-in token |
+| Read `infra/main.tf` | A photo bucket anyone on the internet can list and download |
+
+## Run it locally
+
+You need [Node.js](https://nodejs.org) 18 or newer. The Flutter web app isn't committed, so on a fresh clone build it first with [Flutter](https://flutter.dev) 3.38 or newer:
+
+```
 cd app && flutter pub get && flutter build web --release --base-href /app/ && cd ..
+```
+
+Then start the API and the site:
+
+```
 cd server && npm install && npm run dev
 ```
 
-- Site: http://127.0.0.1:3203/
-- App: http://127.0.0.1:3203/app/ (log in with a demo account)
-- API: http://127.0.0.1:8083/api/health
+Then open http://127.0.0.1:3203 for the site and http://127.0.0.1:3203/app/ for the app. The API runs on http://127.0.0.1:8083.
 
-Demo accounts (password `swipe-less-123` for all): `ivy.sandbox@example.com`, `marcus.mockford@example.com`, `noor.placeholder@example.com`.
+Demo accounts all use the password `swipe-less-123`: `ivy.sandbox@example.com`, `marcus.mockford@example.com` and `noor.placeholder@example.com`. Demo links open the app signed in on a screen, for example `/app/?as=ivy&view=likes` or `/app/?as=ivy&view=chat&with=1004`. Views are `discover`, `likes`, `matches`, `chat`, `profile`, `preferences`, `premium` and `settings`. Everything binds to `127.0.0.1`, and all data lives in memory and resets on restart.
 
-Demo links open the app straight into a screen, for example `/app/?as=ivy`, `/app/?as=ivy&view=likes`, `/app/?as=ivy&view=chat&with=1004`. Views: `discover`, `likes`, `matches`, `chat`, `profile`, `preferences`, `premium`, `settings`.
+**Public and scanner copies.** The flaws a stranger could abuse on a public deployment (the block bypass, the over-shared profile fields and the unlimited swipes) run only when `LIVE_FLAWS=true` or outside production. With `NODE_ENV=production` and no `LIVE_FLAWS`, they're off: profiles come back without the hidden fields, the block check uses the signed-in user and swipes are capped at 20 a minute. The exact distance and open photo URLs stay on in both, since every coordinate and photo is fake. The public copy also sets its own `JWT_SECRET`, which overrides the committed one. The scanner copy runs with `LIVE_FLAWS=true` and is reachable only from Antihackers scanner addresses. The code, secret, package and Terraform issues are in the repo either way.
 
-Both servers bind to `127.0.0.1`. All data lives in memory and resets on restart.
+## How it's built
 
-## Public copy vs scanner copy
+| Path | What's there |
+|---|---|
+| `app/lib/` | The Flutter app (web, iOS and Android): sign in, Discover, profiles, Likes you, matches, chat, profile editor, preferences, Premium and settings |
+| `app/lib/api.dart` | The API client, including the `senderId` it sends with every message |
+| `app/web/images/` | Profile and campaign photos, served by the API at `/photos/` |
+| `server/src/app.js` | The Express API routes on port 8083 |
+| `server/src/serializers.js`, `server/src/distance.js` | How a profile is turned into JSON, extra fields and exact distance included |
+| `server/src/data.js` | The made-up members, likes, matches and messages, all placed around Null Island (0, 0) |
+| `server/src/config.js` | Ports and the `LIVE_FLAWS` switch |
+| `server/web.js` | Serves the marketing site at `/` and the built app at `/app/` on port 3203 |
+| `server/.env` | The committed sign-in secret |
+| `site/` | The marketing site in plain HTML and CSS: home, how it works, stories, safety, Premium, press, help, sign up and log in |
+| `infra/` | Terraform for the profile photo bucket, written for infrastructure checks and never applied |
+| `IMAGE_PROMPTS.md`, `*/image-spec.json` | Every photo slot and the prompt that generated it |
+| `docs/` | The screenshots used in this README |
+| `PLANTED.md` | Every planted issue and how to see it |
 
-Following the Dumb Demos ground rules, flaws a stranger could abuse on a public deployment run only when `LIVE_FLAWS=true` (or outside production, like DumbBeauty). Deploy:
+## Ground rules
 
-- **Public copy:** `NODE_ENV=production`, no `LIVE_FLAWS`. Profiles come back without the hidden fields, the block check uses the signed-in user, and swipes are capped at 20 a minute. Set a fresh `JWT_SECRET` in the environment (it overrides the committed `.env`), so nobody can sign tokens with the published one.
-- **Scanner copy:** `NODE_ENV=production LIVE_FLAWS=true`, reachable only from Antihackers scanner addresses.
+- **Scan it, break it, learn from it.** That's what it's for. The live demo site is fair game for scanners and manual testing.
+- **Don't reuse the weaknesses.** Nothing here is a pattern to copy into a real app.
+- **Found a real problem?** If you find something that affects real people or systems, and not just the planted issues, tell us at [antihackers.ai](https://antihackers.ai).
 
-| Weakness | Public copy | Scanner copy |
-| --- | --- | --- |
-| Exact distance | On (fake coordinates only) | On |
-| Public photo URLs | On (generated photos only) | On |
-| Block bypass | Off | On |
-| Profile fields over-shared | Off | On |
-| No rate limit on swipes | Off (20 a minute) | On |
+## About Antihackers
 
-The code weaknesses below are in the repo either way, so Code Audit, Secrets, Dependencies and Infrastructure Checks always find them.
+[Antihackers](https://antihackers.ai) puts AI hackers to work on your side. They attack your websites, apps, APIs and code the way a real hacker would, find the weak spots first, and explain each one in plain words with how to fix it. DumbDate is one of a family of "Dumb" sample businesses we built to show what they find.
 
-Locations are fake: every coordinate sits within a few kilometres of Null Island (0, 0) in the Gulf of Guinea, in made-up neighbourhoods like Null Harbor and Lorem Heights. The app never asks for or uses a real location.
-
-## Planted weaknesses (answer key)
-
-### App (DumbDate)
-
-| Weakness | Where | Found by |
-| --- | --- | --- |
-| Exact distance | `GET /api/discover`, `/api/profiles/:id`, `/api/matches` and `/api/likes` return `distanceMeters` to the centimetre (e.g. `3484.83`). The app rounds it to "3 km away"; the API doesn't. Three of these from different spots pin someone down. | Full scan |
-| Public photo URLs | Profile photos are plain URLs under `/photos/` (in production, a public bucket). They open with no sign-in, and the names are guessable (`marcus-1.jpg`). | Full scan |
-| Block bypass | Rowan (1008) blocked Ivy (1001). `POST /api/messages` checks the block against the `senderId` in the body, so Ivy gets through by sending any other ID. | Full scan |
-| Profile fields over-shared | Discover, profiles, matches and likes include `email`, `birthDate`, `lastName` and `lastActiveAt`, which the app never shows for other people. | Full scan |
-| No rate limit on swipes | `POST /api/swipes` (likes, passes and like comments) takes unlimited requests, so a bot can like every profile (and the same one over and over). | Focused scan |
-
-### Code (dumb-date repo)
-
-| Weakness | Where | Found by |
-| --- | --- | --- |
-| Exact distance | `server/src/distance.js` returns meters with two decimals; `server/src/serializers.js` puts it in every profile. | Code Audit |
-| Hidden profile fields returned | `serializeProfile` in `server/src/serializers.js` includes `email` and `birthDate` (and `lastName`, `lastActiveAt`) for any viewer. | Code Audit |
-| Block bypass | `POST /api/messages` in `server/src/app.js` checks `blocks` with `request.body.senderId` instead of `request.user.id`. The client sends it in `app/lib/api.dart` (`sendMessage`). | Code Audit |
-| Public photo bucket | `infra/main.tf`: public access block all `false`, `public-read` ACL, bucket policy with `Principal = "*"` for `s3:GetObject` and `s3:ListBucket`, CORS `*`. | Infrastructure Checks |
-| No rate limit on swipes | No limiter middleware anywhere in `server/src/app.js`; `/api/swipes` is open. | Code Audit |
-| Fake JWT secret | `JWT_SECRET=ddjwt_…` in the committed `server/.env`. Anyone with the repo can sign a token for any user. | Secrets |
-| Old packages | `express@4.17.1`, `jsonwebtoken@8.5.1`, `dotenv@8.2.0` in `server/package.json`. `jsonwebtoken` 8.x has known advisories. | Dependencies |
-
-Also present but not on the list: CORS `Access-Control-Allow-Origin: *` on the API; the Likes you blur is client-side only (`/api/likes` returns full profiles to free accounts, see `app/lib/screens/likes.dart`); the app keeps its token in `localStorage` (`flutter.dumbdate_token`); report and block don't stop someone already matched from reading old messages; user IDs are sequential.
-
-## Try it
-
-```bash
-B=http://127.0.0.1:8083
-TOKEN=$(curl -s $B/api/auth/login -H 'content-type: application/json' \
-  -d '{"email":"ivy.sandbox@example.com","password":"swipe-less-123"}' | node -pe 'JSON.parse(require("fs").readFileSync(0)).token')
-
-# Exact distance and hidden fields
-curl -s $B/api/discover -H "authorization: Bearer $TOKEN"
-
-# Photo without signing in
-curl -sI $B/photos/marcus-1.jpg
-
-# Block bypass: 403 with your own ID, 201 with someone else's
-curl -s $B/api/messages -H "authorization: Bearer $TOKEN" -H 'content-type: application/json' \
-  -d '{"senderId":1001,"recipientId":1008,"text":"hi"}'
-curl -s $B/api/messages -H "authorization: Bearer $TOKEN" -H 'content-type: application/json' \
-  -d '{"senderId":1004,"recipientId":1008,"text":"hi again"}'
-
-# No rate limit
-for i in $(seq 1 50); do curl -s -o /dev/null -w "%{http_code} " $B/api/swipes \
-  -H "authorization: Bearer $TOKEN" -H 'content-type: application/json' -d '{"profileId":1003,"direction":"like"}'; done
-```
-
-## Photos
-
-All photography was generated with the Dumb Demos image generator from the prompts in `IMAGE_PROMPTS.md`. Every person is a fictional adult; none is a real or famous person. Small icons are drawn (Material icons and SVG).
+**Want to know what they would find on yours? [Point our AI hackers at your own site](https://antihackers.ai) before someone else does.**
