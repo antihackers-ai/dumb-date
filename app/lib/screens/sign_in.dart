@@ -236,10 +236,30 @@ class _SignInScreenState extends State<SignInScreen> {
               'Sign in to see who\'s nearby today.',
               style: body(16, color: Palette.muted),
             ),
-            const SizedBox(height: 32),
+            const SizedBox(height: 24),
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+              decoration: BoxDecoration(
+                color: const Color(0xFFFFF4D6),
+                borderRadius: BorderRadius.circular(12),
+              ),
+              child: Text(
+                "Demo site. Don't enter real details.",
+                style: body(
+                  14,
+                  weight: FontWeight.w600,
+                  color: const Color(0xFF5C4300),
+                ),
+              ),
+            ),
+            const SizedBox(height: 20),
             TextField(
               controller: emailController,
-              decoration: const InputDecoration(labelText: 'Email'),
+              decoration: const InputDecoration(
+                labelText: 'Email',
+                hintText: 'demo@example.com',
+              ),
               keyboardType: TextInputType.emailAddress,
             ),
             const SizedBox(height: 12),
